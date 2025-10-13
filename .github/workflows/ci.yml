@@ -8,6 +8,7 @@ on:
     branches: ["*"] # Toutes les PR vers n’importe quelle branche
 
 jobs:
+
   test:
     name: Continuous Integration
     runs-on: ubuntu-latest
@@ -21,8 +22,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-
-      
+ 
       - name: Install dependencies
         run: npm ci
 

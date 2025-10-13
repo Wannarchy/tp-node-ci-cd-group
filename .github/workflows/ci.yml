@@ -3,9 +3,9 @@ name: CI/CD Node.js Pipeline
 #Déclenchement sur toutes les branches
 on:
   push:
-    branches: ["*"] # Toutes les branches
+    branches: ["*"] #Toutes les branches
   pull_request:
-    branches: ["*"] # Toutes les PR vers n’importe quelle branche
+    branches: ["*"] #Toutes les PR vers n’importe quelle branche
 
 jobs:
 
@@ -38,8 +38,7 @@ jobs:
     steps:     
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      
+     
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:

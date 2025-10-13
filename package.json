@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "jest": "^30.2.0",
+    "save-dev": "^0.0.1-security"
+  },
+  "name": "tp-node-ci-cd-group",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wannarchy/tp-node-ci-cd-group.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Wannarchy/tp-node-ci-cd-group/issues"
+  },
+  "homepage": "https://github.com/Wannarchy/tp-node-ci-cd-group#readme"
+}
